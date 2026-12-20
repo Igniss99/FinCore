@@ -11,7 +11,7 @@
 | Асинхронность и память | Swift Concurrency, `async/await`, Task, Actor, MainActor, GCD и Combine. ARC, отладка и профилирование с LLDB, Memory Graph и Instruments. |
 | Сеть и данные | REST, HTTP/JSON, URLSession и Codable. Сессионное состояние, Core Data и Keychain. Загрузка данных, потеря связи и представление результата. |
 | Документы и возможности iOS | VisionKit, Vision, AVFoundation, PDFKit, PhotosUI и SwiftUI `fileImporter`. Разрешения, UserNotifications, APNs и Code Signing. |
-| Архитектура и качество | ООП, SOLID, шаблоны проектирования, внедрение зависимостей, Swift Package Manager, XCTest и XCUITest. Тестирование переходов состояний и пользовательских сценариев. |
+| Архитектура и качество | ООП, SOLID, шаблоны проектирования, внедрение зависимостей, Swift Package Manager, Swift Testing для проверки переходов состояний, XCTest для чтения существующих тестов и XCUITest для проверки действий пользователя в интерфейсе. |
 | Инженерный процесс | Git, GitHub, чтение diff, код-ревью, Codex, Markdown и SDD. Постановка требований, проверяемые сценарии и оценка результатов агента. |
 
 Подборки вакансий также дают темы для самостоятельного изучения, включая Objective-C, альтернативные архитектурные паттерны, инструменты сборки и snapshot-тесты. Для будущего исследования AI-интерфейса можно рассмотреть GigaChat API, Tool Calling, Structured Output, Streaming и MCP.
