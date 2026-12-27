@@ -2,6 +2,16 @@
 
 FinCore — учебный проект по нативной iOS-разработке. Владелец изучает технологии, утверждает требования и передаёт задачи Codex. Дополнительных агентов подключай по указанию владельца.
 
+## Project skills
+
+Respond in Russian. Load the relevant skill for the requested role. A new chat should use the current task, repository state and any learner checkpoint supplied by the owner.
+
+- [$analyst](.agents/skills/analyst/SKILL.md) clarifies requirements and acceptance criteria.
+- [$developer](.agents/skills/developer/SKILL.md) implements approved tasks and tests them.
+- [$teacher](.agents/skills/teacher/SKILL.md) guides the owner through hands-on exercises in FinCore.
+
+Spec Kit CLI installation is separate from repository initialization. The owner has deferred templates and feature documents. Do not run `specify init` or generate those files until requested.
+
 ## Перед работой
 
 - Проверь состояние Git. Прочитай относящиеся к задаче документы, действующую спецификацию и существующий код. Сохраняй чужие изменения.
