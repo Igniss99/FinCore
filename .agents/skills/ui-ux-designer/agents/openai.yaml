@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX-дизайнер FinCore"
+  short_description: "Проектирование экранов iOS и прототипов FinCore в Figma"
+  default_prompt: "Используй $ui-ux-designer для разбора экрана FinCore."

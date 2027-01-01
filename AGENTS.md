@@ -8,6 +8,7 @@ Respond in Russian. Load the relevant skill for the requested role. A new chat s
 
 - [$researcher](.agents/skills/researcher/SKILL.md) explores how a process works and how it could work in FinCore before requirements are defined.
 - [$analyst](.agents/skills/analyst/SKILL.md) clarifies requirements and acceptance criteria.
+- [$ui-ux-designer](.agents/skills/ui-ux-designer/SKILL.md) designs and reviews iOS screens, Figma prototypes and handoffs for SwiftUI.
 - [$developer](.agents/skills/developer/SKILL.md) implements approved tasks and tests them.
 - [$teacher](.agents/skills/teacher/SKILL.md) guides the owner through hands-on exercises in FinCore.
 

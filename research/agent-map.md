@@ -5,8 +5,9 @@
 ## Роли
 
 - `$teacher` — для следующего упражнения найди тему в `docs/LEARNING.md` и «Ближайшие темы» в `docs/ROADMAP.md`. Для разбора попытки начни с кода ученика.
-- `$researcher` — исходный случай в `docs/AS_IS.md`, цель в `docs/TO_BE.md`, исследования в `research/README.md`. Для платежей проверь модель и MVP.
-- `$analyst` — цель в `docs/PRODUCT.md`, границы в `docs/MVP.md`, «Открытые вопросы» в `docs/TO_BE.md`, требования функции в её spec.md.
+- `$researcher` — исходный случай в `docs/AS_IS.md`, цель в `docs/TO_BE.md`, текущий отчёт в `research/education-payment-scenario.md`, остальные исследования в `research/README.md`. Для платежей проверь модель и MVP.
+- `$analyst` — для первой спецификации начни с `research/fincore-ui.md` и `research/education-payment-scenario.md`. Далее проверь цель в `docs/PRODUCT.md`, границы в `docs/MVP.md`, «Открытые вопросы» в `docs/TO_BE.md`, требования функции в её spec.md.
+- `$ui-ux-designer` — начни с `research/fincore-ui.md` и спецификации функции, если она есть. Проверь границы показа в `docs/MVP.md`, маршрут в `docs/TO_BE.md`, состояния в `docs/DOMAIN.md` и примеры расчёта в `research/education-payment-scenario.md`. Для разбора референсов проверь наличие и обезличивание файлов в `docs/screenshots/`.
 - `$developer` — для реализации найди утверждённые spec.md, plan.md и tasks.md в `specs/NNN-feature-name/`, затем затронутый код и тесты. Для диагностики начни с ошибки.
 
 ## Темы
